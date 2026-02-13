@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1" />
+    <title>HSO Chat</title>
+    <link rel="icon" href="/hso-favicon.png" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="hso-header">
+      <div class="brand">
+        <!-- Use approved HSO logo if you have it; ensure compliance with brand manual -->
+        <div class="logo-box">HSO</div>
+        <h1>HSO Chat</h1>
+      </div>
+    </header>
+
+    <main class="chat">
+      <div id="messages" class="messages" aria-live="polite"></div>
+
+      <details class="debug-wrap">
+        <summary>Debug details</summary>
+        <pre id="debug" class="debug">No requests yet.</pre>
+      </details>
+
+      <form id="chat-form" class="input-row">
+        <input id="prompt" type="text" placeholder="Type a message…" autocomplete="off" required />
+        <button type="submit" class="btn-accent">Send</button>
+      </form>
+    </main>
+
+    <footer class="hso-footer">
+      <small>Powered by a local free LLM (Ollama) — no external keys.</small>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
